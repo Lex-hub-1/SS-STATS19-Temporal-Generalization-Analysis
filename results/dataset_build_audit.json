@@ -1,0 +1,202 @@
+{
+  "raw_source": "official DfT STATS19 collision, vehicle, and casualty CSVs; no legacy derived CSV",
+  "coverage": "2020-01-01 through 2024-11-30",
+  "feature_sources": {
+    "PedCrossFacilities": "pedestrian_crossing_physical_facilities_historic",
+    "RiderIMD": "driver_imd_decile",
+    "NumCasualties": "number_of_casualties",
+    "JourneyPurpose": "journey_purpose_of_driver",
+    "Longitude": "longitude",
+    "Latitude": "latitude",
+    "NumVehicles": "number_of_vehicles",
+    "CasualtySex": "sex_of_casualty",
+    "CasualtyAge": "age_of_casualty",
+    "SiteCondition": "special_conditions_at_site",
+    "SpeedLimit": "speed_limit",
+    "RiderAge": "age_of_driver",
+    "CasualtyIMD": "casualty_imd_decile",
+    "TypeVehCasualty": "casualty_type",
+    "JunctionLoc": "junction_location",
+    "LightCondition": "light_conditions",
+    "Month": "derived from date",
+    "DayWeek": "day_of_week",
+    "RiderSex": "sex_of_driver",
+    "RoadCondition": "road_surface_conditions",
+    "DayTime": "derived four-level band from time",
+    "ImpactPoint": "first_point_of_impact",
+    "Weather": "weather_conditions",
+    "AreaType": "urban_or_rural_area",
+    "RoleCasualty": "casualty_class"
+  },
+  "missing_sentinels": {
+    "PedCrossFacilities": [
+      -1,
+      9,
+      99
+    ],
+    "RiderIMD": [
+      -1
+    ],
+    "NumCasualties": [
+      -1
+    ],
+    "JourneyPurpose": [
+      -1
+    ],
+    "Longitude": [],
+    "Latitude": [],
+    "NumVehicles": [
+      -1
+    ],
+    "CasualtySex": [
+      -1
+    ],
+    "CasualtyAge": [
+      -1
+    ],
+    "SiteCondition": [
+      -1
+    ],
+    "SpeedLimit": [
+      -1,
+      99
+    ],
+    "RiderAge": [
+      -1
+    ],
+    "CasualtyIMD": [
+      -1
+    ],
+    "TypeVehCasualty": [
+      -1
+    ],
+    "JunctionLoc": [
+      -1
+    ],
+    "LightCondition": [
+      -1
+    ],
+    "Month": [],
+    "DayWeek": [
+      -1
+    ],
+    "RiderSex": [
+      -1
+    ],
+    "RoadCondition": [
+      -1
+    ],
+    "DayTime": [],
+    "ImpactPoint": [
+      -1
+    ],
+    "Weather": [
+      -1
+    ],
+    "AreaType": [
+      -1
+    ],
+    "RoleCasualty": [
+      -1
+    ]
+  },
+  "pedestrian_crossing_mapping": {
+    "preferred": "pedestrian_crossing_physical_facilities_historic codes 0,1,4,5,7,8",
+    "fallback_when_historic_is_minus_1": {
+      "0": 0,
+      "13": 1,
+      "14": 4,
+      "15": 5,
+      "16": 7,
+      "17": 8
+    },
+    "unrecoverable_current_codes": [
+      11,
+      12,
+      99
+    ]
+  },
+  "type_vehicle_mapping": {
+    "exact_escooter_driver_or_passenger": 90,
+    "pedestrian": 0,
+    "other_vehicle_occupant": "raw casualty_type"
+  },
+  "n_records": 6121,
+  "n_collisions": 5752,
+  "missing_after_mapping": {
+    "PedCrossFacilities": 208,
+    "RiderIMD": 1545,
+    "NumCasualties": 0,
+    "JourneyPurpose": 2,
+    "Longitude": 1,
+    "Latitude": 1,
+    "NumVehicles": 0,
+    "CasualtySex": 53,
+    "CasualtyAge": 240,
+    "SiteCondition": 747,
+    "SpeedLimit": 1,
+    "RiderAge": 998,
+    "CasualtyIMD": 809,
+    "TypeVehCasualty": 0,
+    "JunctionLoc": 27,
+    "LightCondition": 0,
+    "Month": 0,
+    "DayWeek": 0,
+    "RiderSex": 2,
+    "RoadCondition": 75,
+    "DayTime": 0,
+    "ImpactPoint": 100,
+    "Weather": 0,
+    "AreaType": 0,
+    "RoleCasualty": 0
+  },
+  "type_vehicle_counts": {
+    "0": 912,
+    "1": 217,
+    "2": 4,
+    "3": 34,
+    "4": 9,
+    "5": 10,
+    "8": 2,
+    "9": 93,
+    "11": 16,
+    "19": 10,
+    "22": 10,
+    "23": 1,
+    "90": 4802,
+    "97": 1
+  },
+  "ped_cross_counts_by_year": {
+    "2020": {
+      "missing": 31,
+      "observed": 453
+    },
+    "2021": {
+      "missing": 49,
+      "observed": 1385
+    },
+    "2022": {
+      "missing": 31,
+      "observed": 1471
+    },
+    "2023": {
+      "missing": 60,
+      "observed": 1327
+    },
+    "2024": {
+      "missing": 37,
+      "observed": 1277
+    }
+  },
+  "site_condition_missing_by_year": {
+    "2020": 1,
+    "2021": 7,
+    "2022": 13,
+    "2023": 33,
+    "2024": 693
+  },
+  "rider_linkage": {
+    "casualty_vehicle_match": 5696,
+    "collision_default": 425
+  }
+}

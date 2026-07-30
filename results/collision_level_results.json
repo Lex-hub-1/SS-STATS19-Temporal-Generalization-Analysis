@@ -1,0 +1,323 @@
+{
+  "protocol": {
+    "data_source": "Raw STATS19 tables with true collision_index",
+    "unit_of_analysis": "one row per casualty",
+    "preprocessing": "fold-fitted field-specific missing handling, imputation, continuous scaling, SMOTENC, and LightGBM native categorical features on training only",
+    "grouped_holdout": "first fold of shuffled StratifiedGroupKFold",
+    "random_state": 42,
+    "data_sha256": "4e203a64e85c05ad7b25e186ee91d465f01d603f913ca931aa8b2a0806d8f0dd",
+    "versions": {
+      "python": "3.11.2",
+      "pandas": "3.0.3",
+      "scikit_learn": "1.9.0",
+      "lightgbm": "4.7.0",
+      "shap": "0.51.0"
+    }
+  },
+  "n_records": 6121,
+  "n_collisions": 5752,
+  "n_multi_casualty_collisions": 341,
+  "n_records_in_multi_casualty": 710,
+  "pct_records_in_multi_casualty": 11.6,
+  "row_random_split": {
+    "n_train": 4896,
+    "n_test": 1225,
+    "train_class_counts": {
+      "1": 3515,
+      "0": 1381
+    },
+    "test_class_counts": {
+      "1": 880,
+      "0": 345
+    },
+    "overlapping_collision_ids": 108,
+    "test_records_from_overlapping_collisions": 113,
+    "n": 1225,
+    "class_counts": {
+      "1": 880,
+      "0": 345
+    },
+    "accuracy": 0.6269,
+    "f1_weighted": 0.6337,
+    "auc_roc": 0.6101,
+    "recall_minority": 0.4058,
+    "pr_auc_minority": 0.372,
+    "specificity": 0.7136,
+    "mcc": 0.1152,
+    "confusion_matrix": [
+      [
+        140,
+        205
+      ],
+      [
+        252,
+        628
+      ]
+    ]
+  },
+  "grouped_split": {
+    "fold": 1,
+    "n_train": 4897,
+    "n_test": 1224,
+    "n_train_groups": 4600,
+    "n_test_groups": 1152,
+    "group_overlap": 0,
+    "n": 1224,
+    "class_counts": {
+      "1": 879,
+      "0": 345
+    },
+    "accuracy": 0.6389,
+    "f1_weighted": 0.643,
+    "auc_roc": 0.619,
+    "recall_minority": 0.4,
+    "pr_auc_minority": 0.3845,
+    "specificity": 0.7327,
+    "mcc": 0.1297,
+    "confusion_matrix": [
+      [
+        138,
+        207
+      ],
+      [
+        235,
+        644
+      ]
+    ]
+  },
+  "stratified_group_kfold_cv": {
+    "n_folds": 5,
+    "f1_weighted_mean": 0.6401,
+    "f1_weighted_sd": 0.008,
+    "auc_roc_mean": 0.6142,
+    "auc_roc_sd": 0.009,
+    "recall_minority_mean": 0.4206,
+    "recall_minority_sd": 0.0166,
+    "folds": [
+      {
+        "fold": 1,
+        "n_train": 4897,
+        "n_test": 1224,
+        "n_train_groups": 4600,
+        "n_test_groups": 1152,
+        "group_overlap": 0,
+        "n": 1224,
+        "class_counts": {
+          "1": 879,
+          "0": 345
+        },
+        "accuracy": 0.6389,
+        "f1_weighted": 0.643,
+        "auc_roc": 0.619,
+        "recall_minority": 0.4,
+        "pr_auc_minority": 0.3845,
+        "specificity": 0.7327,
+        "mcc": 0.1297,
+        "confusion_matrix": [
+          [
+            138,
+            207
+          ],
+          [
+            235,
+            644
+          ]
+        ]
+      },
+      {
+        "fold": 2,
+        "n_train": 4897,
+        "n_test": 1224,
+        "n_train_groups": 4599,
+        "n_test_groups": 1153,
+        "group_overlap": 0,
+        "n": 1224,
+        "class_counts": {
+          "1": 879,
+          "0": 345
+        },
+        "accuracy": 0.6299,
+        "f1_weighted": 0.6381,
+        "auc_roc": 0.6156,
+        "recall_minority": 0.429,
+        "pr_auc_minority": 0.3815,
+        "specificity": 0.7088,
+        "mcc": 0.1318,
+        "confusion_matrix": [
+          [
+            148,
+            197
+          ],
+          [
+            256,
+            623
+          ]
+        ]
+      },
+      {
+        "fold": 3,
+        "n_train": 4897,
+        "n_test": 1224,
+        "n_train_groups": 4601,
+        "n_test_groups": 1151,
+        "group_overlap": 0,
+        "n": 1224,
+        "class_counts": {
+          "1": 879,
+          "0": 345
+        },
+        "accuracy": 0.6397,
+        "f1_weighted": 0.6447,
+        "auc_roc": 0.5983,
+        "recall_minority": 0.4116,
+        "pr_auc_minority": 0.3778,
+        "specificity": 0.7292,
+        "mcc": 0.1369,
+        "confusion_matrix": [
+          [
+            142,
+            203
+          ],
+          [
+            238,
+            641
+          ]
+        ]
+      },
+      {
+        "fold": 4,
+        "n_train": 4896,
+        "n_test": 1225,
+        "n_train_groups": 4600,
+        "n_test_groups": 1152,
+        "group_overlap": 0,
+        "n": 1225,
+        "class_counts": {
+          "1": 879,
+          "0": 346
+        },
+        "accuracy": 0.618,
+        "f1_weighted": 0.6271,
+        "auc_roc": 0.6177,
+        "recall_minority": 0.4191,
+        "pr_auc_minority": 0.3819,
+        "specificity": 0.6962,
+        "mcc": 0.1099,
+        "confusion_matrix": [
+          [
+            145,
+            201
+          ],
+          [
+            267,
+            612
+          ]
+        ]
+      },
+      {
+        "fold": 5,
+        "n_train": 4897,
+        "n_test": 1224,
+        "n_train_groups": 4608,
+        "n_test_groups": 1144,
+        "group_overlap": 0,
+        "n": 1224,
+        "class_counts": {
+          "1": 879,
+          "0": 345
+        },
+        "accuracy": 0.6397,
+        "f1_weighted": 0.6474,
+        "auc_roc": 0.6202,
+        "recall_minority": 0.4435,
+        "pr_auc_minority": 0.3659,
+        "specificity": 0.7167,
+        "mcc": 0.1535,
+        "confusion_matrix": [
+          [
+            153,
+            192
+          ],
+          [
+            249,
+            630
+          ]
+        ]
+      }
+    ]
+  },
+  "shap_comparison": {
+    "grouped_top5": [
+      "ImpactPoint",
+      "RiderAge",
+      "PedCrossFacilities",
+      "JourneyPurpose",
+      "Latitude"
+    ],
+    "row_random_top5": [
+      "ImpactPoint",
+      "RiderAge",
+      "PedCrossFacilities",
+      "Month",
+      "JunctionLoc"
+    ],
+    "grouped_importance": {
+      "ImpactPoint": 0.29883448,
+      "RiderAge": 0.24078834,
+      "PedCrossFacilities": 0.20120318,
+      "JourneyPurpose": 0.13061383,
+      "Latitude": 0.1281533,
+      "JunctionLoc": 0.11750196,
+      "TypeVehCasualty": 0.11535084,
+      "NumCasualties": 0.09265904,
+      "Weather": 0.08456756,
+      "CasualtyAge": 0.0842937,
+      "CasualtyIMD": 0.075626,
+      "RiderSex": 0.07530735,
+      "DayWeek": 0.0651147,
+      "RoleCasualty": 0.06305173,
+      "SpeedLimit": 0.05998073,
+      "Month": 0.05102497,
+      "Longitude": 0.05051251,
+      "RoadCondition": 0.05041056,
+      "NumVehicles": 0.04979721,
+      "RiderIMD": 0.03973678,
+      "CasualtySex": 0.03941753,
+      "AreaType": 0.01727573,
+      "DayTime": 0.01708899,
+      "LightCondition": 0.00905101,
+      "SiteCondition": 0.00512456
+    },
+    "row_random_importance": {
+      "ImpactPoint": 0.27205987,
+      "RiderAge": 0.26270123,
+      "PedCrossFacilities": 0.21724383,
+      "Month": 0.12433564,
+      "JunctionLoc": 0.11766286,
+      "NumCasualties": 0.11489777,
+      "Latitude": 0.11349658,
+      "JourneyPurpose": 0.10680028,
+      "RiderIMD": 0.09708723,
+      "SpeedLimit": 0.09059228,
+      "Weather": 0.08722541,
+      "CasualtyAge": 0.08594648,
+      "TypeVehCasualty": 0.07674555,
+      "LightCondition": 0.07462554,
+      "DayWeek": 0.06850691,
+      "NumVehicles": 0.06747423,
+      "RiderSex": 0.06093134,
+      "Longitude": 0.05797065,
+      "RoleCasualty": 0.05575509,
+      "CasualtyIMD": 0.05525888,
+      "RoadCondition": 0.02428571,
+      "CasualtySex": 0.02356073,
+      "DayTime": 0.01222516,
+      "AreaType": 0.00905715,
+      "SiteCondition": 0.00537979
+    },
+    "spearman_rho": 0.7623,
+    "spearman_p": 9.474478504307564e-06,
+    "top5_overlap": 3
+  },
+  "interpretation": "The row-random split contains measured collision overlap, whereas every grouped fold has zero overlap. Performance differences are descriptive and are not treated as proof that collision leakage has no effect."
+}

@@ -1,0 +1,127 @@
+{
+  "source": "UK Department for Transport STATS19 road safety open data",
+  "retrieved": "2026-07-28",
+  "license": "Open Government Licence v3.0",
+  "files": [
+    {
+      "year": 2020,
+      "table": "casualty",
+      "filename": "dft-road-casualty-statistics-casualty-2020.csv",
+      "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-casualty-2020.csv",
+      "bytes": 9484414,
+      "sha256": "e6496cfc752e5584b293e7540404d5baeefc273cad94bc92527b18740bba4d26"
+    },
+    {
+      "year": 2021,
+      "table": "casualty",
+      "filename": "dft-road-casualty-statistics-casualty-2021.csv",
+      "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-casualty-2021.csv",
+      "bytes": 10453396,
+      "sha256": "c4c074e93976d4c56f009d246a5373195e040225871886e54d1fb3262472856a"
+    },
+    {
+      "year": 2022,
+      "table": "casualty",
+      "filename": "dft-road-casualty-statistics-casualty-2022.csv",
+      "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-casualty-2022.csv",
+      "bytes": 11010295,
+      "sha256": "effae6d05c2015474b2e128b7802c4bd521a30c7bfb8fa076d66e339e91df7f1"
+    },
+    {
+      "year": 2023,
+      "table": "casualty",
+      "filename": "dft-road-casualty-statistics-casualty-2023.csv",
+      "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-casualty-2023.csv",
+      "bytes": 10788543,
+      "sha256": "4e60e9583ffefaa6fef0f7b38918325b2dcc279428337569444cf33faf5269c6"
+    },
+    {
+      "year": 2024,
+      "table": "casualty",
+      "filename": "dft-road-casualty-statistics-casualty-2024.csv",
+      "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-casualty-2024.csv",
+      "bytes": 10227306,
+      "sha256": "4a5f364306bf322491f9b4996df3891021424aee3a766283870f5f994431cc06"
+    },
+    {
+      "year": 2020,
+      "table": "collision",
+      "filename": "dft-road-casualty-statistics-collision-2020.csv",
+      "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-2020.csv",
+      "bytes": 17929737,
+      "sha256": "2fc862444384fc72988f042cdc4d1ee49f6ce3a21d05859ae138b5fc120ad121"
+    },
+    {
+      "year": 2021,
+      "table": "collision",
+      "filename": "dft-road-casualty-statistics-collision-2021.csv",
+      "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-2021.csv",
+      "bytes": 19687501,
+      "sha256": "8b4f0907b8c94e038d767a7416deb36ab4dfa74883040e544bd0e443229fa4d3"
+    },
+    {
+      "year": 2022,
+      "table": "collision",
+      "filename": "dft-road-casualty-statistics-collision-2022.csv",
+      "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-2022.csv",
+      "bytes": 20580370,
+      "sha256": "ffe977a1af81dc44df1d9f71d73d89359d4e00a6778f93dd1d398597ab20fc02"
+    },
+    {
+      "year": 2023,
+      "table": "collision",
+      "filename": "dft-road-casualty-statistics-collision-2023.csv",
+      "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-2023.csv",
+      "bytes": 20229383,
+      "sha256": "943ba18459a20b3d1322bd8226d11eecbdf727b91243e046cbf2767e9bb950aa"
+    },
+    {
+      "year": 2024,
+      "table": "collision",
+      "filename": "dft-road-casualty-statistics-collision-2024.csv",
+      "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-2024.csv",
+      "bytes": 19593617,
+      "sha256": "a3881e5e2cef3363a3cbbff50c38928323469b2f071cecbfb61904f3d01f7bdc"
+    },
+    {
+      "year": 2020,
+      "table": "vehicle",
+      "filename": "dft-road-casualty-statistics-vehicle-2020.csv",
+      "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-vehicle-2020.csv",
+      "bytes": 18386160,
+      "sha256": "54d461bd9b069bad64360a9ceff0940e5666b425fe05abca32371a0284ce96e7"
+    },
+    {
+      "year": 2021,
+      "table": "vehicle",
+      "filename": "dft-road-casualty-statistics-vehicle-2021.csv",
+      "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-vehicle-2021.csv",
+      "bytes": 20519491,
+      "sha256": "f6f12b50e0cc33198d2ce3b28136004f7356a7e743779f493f913b6c85e071d5"
+    },
+    {
+      "year": 2022,
+      "table": "vehicle",
+      "filename": "dft-road-casualty-statistics-vehicle-2022.csv",
+      "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-vehicle-2022.csv",
+      "bytes": 21324503,
+      "sha256": "2745d30207b9e225a726c1854ccf6c7ce962ae62d5ee3373e0313bae21761a06"
+    },
+    {
+      "year": 2023,
+      "table": "vehicle",
+      "filename": "dft-road-casualty-statistics-vehicle-2023.csv",
+      "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-vehicle-2023.csv",
+      "bytes": 20914478,
+      "sha256": "9b92e66ae69afd9ebf2d106e8c4f4a01cb4d8a7cf3b4c5e516a290389792514d"
+    },
+    {
+      "year": 2024,
+      "table": "vehicle",
+      "filename": "dft-road-casualty-statistics-vehicle-2024.csv",
+      "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-vehicle-2024.csv",
+      "bytes": 20297548,
+      "sha256": "ce1441152c6a4ad628462fcbf382a3a1c2e657e4421cf60b1d13db49cc12904c"
+    }
+  ]
+}
